@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables</title>
+    <style>
+       /*declaration of variables*/ :root{
+           --color:rgb(108, 237, 130); /*these are called global variables*/
+           --seccolor:pink;
+           --defpad:24px ;/*default padding*/
+           /*--defop:0.2;*/
+
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+ul{
+    display: flex;
+    
+}
+ul li{
+    list-style-type: none;
+    padding: var(--defpad);
+   /* opacity: var(--defop);*/
+}
+ul li:first-child{
+    --color:rgb(226, 102, 13);     /*When we declare a var.in particular block it is called as Local var. which will be applied for that specific block instead of global var.*/
+    background-color: var(--color);
+}
+.nav{
+    background-color:var(--color);
+}
+.container{
+    background-color: var(--seccolor);
+}
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contacts</li>
+        </ul>
+        
+    </div>
+    <div class="container">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae numquam facere laboriosam molestias quos placeat ipsam. Laboriosam suscipit sequi sapiente nisi commodi, non veniam excepturi harum maiores mollitia. Ab hic, laboriosam aperiam totam aliquid eos id magnam sint beatae corrupti, esse fuga, sequi nemo tenetur.</p>
+        </div>
+</body>
+</html>

@@ -1,0 +1,122 @@
+
+
+        .logo img{
+            width: 164px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            font-family: "Segoe UI";
+        }
+
+        .right ul {
+            display: flex;
+            gap: 34px;
+        }
+
+        .right ul li {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+        .right ul li span{
+            padding: 0 5px;
+        }
+
+        div.grids{
+            display: flex;
+            justify-content: center;
+        }
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 40px;
+    transform: translateY(190px);
+    
+    padding: 30px;
+   
+    
+}
+   .div{
+    border: 2px solid rgb(206, 201, 201);
+    border-radius: 20px;
+    height: 190px;
+    width:500px ;
+    background-color: rgb(255, 255, 250);
+   } 
+   h3{
+    font-family: Inter, Helvetica, Arial, Lucida, sans-serif;
+        line-height: 1.3em;
+        color: #222;
+
+   }
+.div1 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    text-align: center;
+    align-content: center;
+    
+    
+}
+
+.div2 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    text-align: center;
+    align-content: center;
+    
+}
+
+.div3 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 5;
+    text-align: center;
+    align-content: center;
+    
+}
+
+.div4 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-row-start: 3;
+    text-align: center;
+    align-content: center;
+    
+}
+
+.div5 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    grid-row-start: 3;
+    text-align: center;
+    align-content: center;
+    
+}
+
+.div6 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-column-start: 5;
+    grid-row-start: 3;
+    text-align: center;
+    align-content: center;
+    
+}
+
+.div7 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    grid-row-start: 5;
+    text-align: center;
+    align-content: center;
+    
+}
+        

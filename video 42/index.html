@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transforms</title>
+    <style>
+        .box{
+            height: 50px;
+            width: 50px;
+            background-color: beige;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            /*Transform Property:Mainly used while making some changes in nav bar*/
+
+            /*transform: rotate(90deg);    (direct rotate via degree)*/
+            /*transform: rotate(0.75turn);  (rotating using turn)*/
+            
+            
+            /*transform: rotateX(95deg);    
+            transform: rotateY('angle');    (rotating along the axis)
+            transform: rotateZ('angle');*/
+
+            /* transform:scale(1.5);
+            transform: scaleY(1.6);   (Can be scaled along the axis)
+            transform: skew(34deg);    (Can be skewed along only X and Y axis) */
+
+            /*To shift the object*/
+           /* transform: translate(40px);the amount of shift can be given in px as well as in %(w.r.t width)*/
+           transform: translateX(80px) translateY(80px);
+        }
+        .container{
+            width: 100vw;
+            height: 80vh;
+            border: 2px solid purple;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            box
+        </div>
+    </div>
+</body>
+</html>

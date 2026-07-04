@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Form</title>
+    <link rel="stylesheet" href="demo.css">
+
+</head>
+<body>
+    <h1>User Login Form</h1>
+    <form action="/submit" method="post">
+        <hr>
+        <div class="name">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required placeholder="enter your name"><br><br>
+    </div>
+    
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required placeholder="enter your mail"><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required placeholder="enter password"><br><br>
+
+        <button type="submit">Submit</button>
+        <hr>
+    </form>
+</body>
+</html>

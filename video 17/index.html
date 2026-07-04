@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <style>
+        /*Element selectors
+        div{
+            background-color: aqua;
+        }*/
+       
+
+        /* Class Selector*/
+        .red {
+            background-color: blue;
+        }
+
+        /* ID selectors */
+        #green {
+            background-color: green;
+        }
+
+        /* Child selectors :only applicable if it is a first child i.e Direct Child*/
+        div>p {
+            background-color: yellow;
+            
+        }
+
+        /*Desendant selector :will be applicable no matter which no. child*/
+        div p {
+            background-color: yellow;
+            color: red;
+        }
+
+        /*Universal Selectors*/
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+
+
+
+
+
+
+
+
+         
+        /*pseudo selectors:Specially Used for Links*/
+        a:visited {
+            color: yellow
+        }
+
+        a:link {
+            /*for non visited links*/
+            color: red;
+        }              
+
+        a:active {
+            background-color: red;
+        }
+
+        a:hover {
+            background-color: rgb(125, 112, 164);
+        }
+
+        p:first-child   /*it means jetha jetha para tyacha parent ch first child hy tetha tetha style apply honar*/                             
+        {
+            background-color: aqua;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <p>i am first</p>
+        <p>i am second</p>
+    </main>
+
+    <div class="red">
+        I am a div
+        <article>
+            <p>I am a Para inside div</p>
+        </article>
+
+    </div>
+    <div id="green">
+        I am another div
+    </div>
+    <a href="https://www.google.com">Go to Google</a>
+    <a href="https://www.instagram.com">Go to Instagram</a>
+    
+</body>
+
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms and input tags</title>
+</head>
+<body>
+    <form action="post">
+        <label for="username">USERNAME</label>
+        <input type="text" name="username" placeholder="Enter Your Username" id="username">
+        <br>
+        <label for="password"></label>
+        <input type="password" name="password" placeholder="Enter Passworrd" id="password">
+        <br>
+        <label for="Male">Male</label>
+        <input type="radio" name="gender" id="Male">
+        <label for="Female">Female</label>
+        <input type="radio" id="Female" name="gender">
+        <br>
+        <select name="Language" id="">
+            <option value="Java">Java</option>
+            <option value="Python">Python</option>
+            <option value="C++">C++</option>
+        </select>
+        <br>
+        <textarea name="Comments" id="Comments" placeholder="Enter Your Comments" rows="4" cols="50"></textarea>
+        <!-- we can also decide the size of Comment BOx -->
+         <br>
+         <label for="Agreed">Bookmark The Web Page</label>
+         <input type="checkbox" name="Subscribe" id="Agreed" value="Yes">
+    </form>
+</body>
+</html>

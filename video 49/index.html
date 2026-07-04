@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Object Fit and Object Cover</title>
+    <style>
+     .container{
+        height: 480px;
+        width: 475px;
+        border: 2px solid black;
+        background-color: rgb(179, 227, 247);
+        background-image: url("https://static.vecteezy.com/vite/assets/photo-masthead-375-BoK_p8LG.webp");/*If the image is small then it get repeated in background(It can be stopped by using background repeat property)*/
+        background-position: center center; /*Here also it does not change image aspect ratio*/
+     }
+     img{
+        height: 480px;
+        width: 475px;
+        object-fit: cover; 
+        /* object fit cover mahatla ki image tyla dilelya width ani height la cover karaych baghnr with maintaining its aspect image ratio 
+          NOTE:It will not cover according to the parent (here Container)*/
+
+
+        /*object-fit: contain; */ 
+        /*Contain: Pura image dikhayga without cutting any of the part*/ 
+
+
+
+        object-position: bottom left; /*(Values like px,% can also be used to move the image according to us)*/     
+        /*Image cut zalyavr jr tyatla kutla specific part jr dskhvych asal tr vaparla jaty*/
+     }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- <img src="https://static.vecteezy.com/vite/assets/photo-masthead-375-BoK_p8LG.webp" alt=""> -->
+    </div>
+</body>
+</html>

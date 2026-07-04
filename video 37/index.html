@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox</title>
+    <style>
+        .container {
+            border: 2px solid red;
+            display: flex;
+            /*this allow u to use flex box properties*/
+            height: 80vh;
+            justify-content: center;
+            /*horizontally center.....there is no justify items in flex box*/
+            /*the content is moved on the basis of direction of main axis*/
+            align-content: flex-start;
+            /*vertically center....for single line items aligh items is used and for more than 1 line items align content is used*/
+
+
+            /*flex-direction:column;*/
+            flex-wrap: wrap;
+
+           /* gap: 30px;.....this is used to create gap between items ...after using this no need of m and p*/
+
+
+        }
+
+        /*in flex box the items are not laid left to right they are laid as per flex direction*/
+        .item {
+            height: 92px;
+            width: 92px;
+            border: 2px solid black;
+            margin: 4px;
+            background-color: purple;
+            /*if u want to move any particular item than align self property is used*/
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+
+
+    </div>
+</body>
+
+</html>
